@@ -29,7 +29,10 @@ No order to view
 {
     "error": "No order to view."
 }
+```
 
+Duplicated customer
+```
 {
     "error": "customer with the email --  laaaurendevlin@gmail.com -- already exists, please try again."
 }
